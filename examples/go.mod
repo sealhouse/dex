@@ -3,7 +3,7 @@ module github.com/dexidp/dex/examples
 go 1.26.0
 
 require (
-	github.com/coreos/go-oidc/v3 v3.21.0
+	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/dexidp/dex/api/v2 v2.4.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/crypto v0.59.0
@@ -25,5 +25,3 @@ require (
 // The example lives in this repository, so it demonstrates this repository's
 // API rather than the last published version of it.
 replace github.com/dexidp/dex/api/v2 => ../api/v2
-
-replace github.com/coreos/go-oidc/v3 => github.com/sealhouse/go-oidc/v3 v3.21.1-rhtas.1
